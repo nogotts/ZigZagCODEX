@@ -1,0 +1,65 @@
+{
+  "name": "NC0.36TOPring_PETG_18m2s",
+  "gcode_file": "NC0.36TOPring_PETG_18m2s.gcode",
+  "gcode_sha256": "f2967b85b3be0e5445a4d31d1a8304e43e542aac87da27871817163e8b2b2aa9",
+  "source_top": "0.36TOPring_PETG_18m2s.gcode",
+  "source_top_sha256": "5b1b93044fc9b5f4a8205b169b5018485587c7d1691cdfd5dfa518beedba520c",
+  "base_source": "8wall0.4356ring_PETG_20m9s.gcode",
+  "base_source_sha256": "f44763f1e0551aa062c326dc5baefe8a23e2893820e424df4da35c65e7f88cb7",
+  "base_deposition_top_Z": 0.43,
+  "source_center": [
+    128.0,
+    126.0
+  ],
+  "base_center": [
+    128.0,
+    126.0
+  ],
+  "XY_translation": [
+    0,
+    0
+  ],
+  "Z_offset": 0.43,
+  "first_deposition_Z": 0.49,
+  "last_deposition_Z": 0.79,
+  "top_source_layers": 6,
+  "top_source_deposition_moves": 7391,
+  "preparation": "Nozzle reheating245C, BED OFF with no bed wait; same AMS slot0 reload; brief5mm off-plate prime and source native garbage wipe; no homing/calibration/bed purge line; retain plate and valid homing coordinates",
+  "bed_setpoint": 0,
+  "no_bed_wait": true,
+  "AMS_slot": 0,
+  "offplate_prime_E": 5,
+  "offplate_prime_feed": 24.9449,
+  "source_actual_widths": [
+    0.299999,
+    0.301698,
+    0.301749,
+    0.344783,
+    0.344785,
+    0.344786,
+    0.346816,
+    0.346821
+  ],
+  "checks": {
+    "base_max_deposition_Z_verified_0p43": true,
+    "centers_both_X128_Y126": true,
+    "XY_no_shift_or_scaling": true,
+    "all_7391_source_deposition_moves_verified": true,
+    "all_source_body_commands_verified": 7601,
+    "source_E_F_width_acceleration_cooling_preserved": true,
+    "all_source_Z_shifted_plus0p43": true,
+    "first_deposition_Z0p49": true,
+    "last_deposition_Z0p79": true,
+    "no_homing_probing_mesh_or_calibration": true,
+    "no_G92_XYZ_frame_reset": true,
+    "no_build_plate_purge_line": true,
+    "nozzle_heating245C_AMSslot0_loading_only": true,
+    "bed_heater_off_all_commands": true,
+    "no_M190_or_cooldown_wait": true,
+    "prep_same_as_previous_except_bed": true,
+    "brief_prime_off_plate_at_waste_chute": true,
+    "normal_source_shutdown_Z_shifted": true
+  },
+  "base_modified_file": "F8wall0.4356ring_PETG_20m9s.gcode",
+  "base_modified_sha256": "83dd61d4efe07067c36c97eadeb80bbbf3e90f4ef8215d4927b4f084e86c5716"
+}
