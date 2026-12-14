@@ -1,0 +1,61 @@
+{
+  "file": "OnPETG_FIX4.0_Kamm_Complete_3mmFinishTails_ClosedRoofBorders_NoScarfInlets.gcode",
+  "source_file": "FIX4.0_Kamm_Complete_3mmFinishTails_ClosedRoofBorders_NoScarfInlets.gcode",
+  "source_sha256": "cf9b11770f289343d0582494f52083c8a36365beaa294a099773b1c66beef76f",
+  "gcode_sha256": "93dbdd0b811c76226e1f376fb0577cc8d6291f33eff151b24ae15ce75071e1b8",
+  "reference_ring": "F70CF8wall0.4356ring_PETG_20m9s.gcode",
+  "source_rectangle_center_XY": [
+    128,
+    128
+  ],
+  "reference_center_XY": [
+    128,
+    126
+  ],
+  "XY_translation": [
+    0,
+    -2
+  ],
+  "main_Z_offset": 0.43,
+  "main_first_extrusion_Z": 0.49,
+  "main_last_extrusion_Z": 8.89,
+  "main_layers": 141,
+  "bed_setpoint": 0,
+  "bed_wait": false,
+  "conditioning_passes": 10,
+  "conditioning_Z_offset": 0,
+  "source_start_line": 280,
+  "source_model_end_line": 36001,
+  "source_conditioning_lines": [
+    11529,
+    11655
+  ],
+  "checks": {
+    "source_commands_compared": 29579,
+    "all_18274_deposition_moves_verified": true,
+    "main_deposition_moves": 18264,
+    "remote_conditioning_passes": 10,
+    "E_F_width_acceleration_K_temperatures_fans_and_arc_offsets_unchanged": true,
+    "same_path_order_same_wipes_same_travel_sequence": true,
+    "main_Z_plus0p430_and_Y_minus2": true,
+    "conditioning_Z_preserved_on_build_plate": true,
+    "main_rectangle_center_matches_ring_X128_Y126": true,
+    "bed_off_no_wait": true,
+    "no_homing_probing_calibration_or_XYZ_reset": true,
+    "all_141_main_layers_retained": true
+  },
+  "main_extrusion_bounds_XYZ": [
+    [
+      113.61699,
+      142.38301
+    ],
+    [
+      112.710299,
+      139.289701
+    ],
+    [
+      0.49,
+      8.89
+    ]
+  ]
+}
